@@ -1,25 +1,25 @@
 class Devconcurrent < Formula
   desc "Worktree aware devcontainer manager, for concurrent development"
   homepage "https://devconcurrent.paholg.com"
-  version "0.0.39"
+  version "0.0.40"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/paholg/devconcurrent/releases/download/v0.0.39/devconcurrent-aarch64-apple-darwin.tar.xz"
-      sha256 "859cab840e3a1cf5296db50d33c817588b299e6ded31008bbd59b40cf357be86"
+      url "https://github.com/paholg/devconcurrent/releases/download/v0.0.40/devconcurrent-aarch64-apple-darwin.tar.xz"
+      sha256 "3a64e975cf31b7403673c4d75c16ed7004c05f25a36df0c405c15e6b859d6059"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/paholg/devconcurrent/releases/download/v0.0.39/devconcurrent-x86_64-apple-darwin.tar.xz"
-      sha256 "9c096bd0ed0fe7bc8329abef55f2e2939445a478bd11e9c4eca28f6103952470"
+      url "https://github.com/paholg/devconcurrent/releases/download/v0.0.40/devconcurrent-x86_64-apple-darwin.tar.xz"
+      sha256 "290c1edc554bdfa31ab84cf87a67668bc70701cb866e1afb8d1b1ac70ffa43c7"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/paholg/devconcurrent/releases/download/v0.0.39/devconcurrent-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "e4411386c14d5c3688e8898816873d34658bd00c81bbd40a400febe4ea02b814"
+      url "https://github.com/paholg/devconcurrent/releases/download/v0.0.40/devconcurrent-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "689fa150ab4c29466c21c33076cfe9f3d6a85ad74ed987b17de06a851335f928"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/paholg/devconcurrent/releases/download/v0.0.39/devconcurrent-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "150e37f0d663a594daeb7916542db92a73b3001b3a1f70b661591e63c1b65e64"
+      url "https://github.com/paholg/devconcurrent/releases/download/v0.0.40/devconcurrent-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "b8086df3c59045ca4cbaae4b631b03f1b26ea58e1135001042c89d40be484c7a"
     end
   end
 
